@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Resume Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="builder-panel">
+    <h2>AI Resume Builder</h2>
+    <p>Create a professional portfolio in seconds ✨</p>
+
+    <div class="progress-bar">
+      <div class="progress" id="progress"></div>
+    </div>
+
+    <input id="name" type="text" placeholder="Full Name">
+    <input id="role" type="text" placeholder="Role">
+    <input id="email" type="email" placeholder="Email">
+    <input id="location" type="text" placeholder="Location">
+    <input id="experience" type="text" placeholder="Experience">
+    <input id="skills" type="text" placeholder="Skills (comma separated)">
+
+    <button id="generateBtn">Generate Resume</button>
+
+    <div class="loading" id="loading">
+      <span></span><span></span><span></span>
+      AI is generating...
+    </div>
+  </div>
+
+  <div class="preview-panel" id="preview">
+    <div class="avatar" id="avatar">Y</div>
+
+    <h1 id="previewName">Your Name</h1>
+    <h3 id="previewRole">Your Role</h3>
+
+    <div class="meta">
+      <p id="previewEmail">email@example.com</p>
+      <p id="previewLocation">Location</p>
+      <p id="previewExperience">Experience</p>
+    </div>
+
+    <div class="score" id="score">AI Score: 78%</div>
+
+    <div class="skills-box" id="skillsBox">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
